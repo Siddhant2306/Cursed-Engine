@@ -1,0 +1,21 @@
+{
+  "name": "ai-superpowers-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for AI-superpowers to create superpowers in Unity",
+  "type": "module",
+  "bin": {
+    "civil-build-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  }
+}

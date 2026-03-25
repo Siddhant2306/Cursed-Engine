@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "--name": {
+      "baseUrl": "http://localhost:8080/mcp"
+    }
+  },
+  "imports": []
+}
